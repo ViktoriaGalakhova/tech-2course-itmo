@@ -3,7 +3,7 @@ plugins {
     id 'application'
 }
 
-group = 'com.example'
+group = 'com.bank.atm'
 version = '1.0-SNAPSHOT'
 
 sourceCompatibility = '21'
@@ -21,7 +21,7 @@ test {
 }
 
 application {
-    mainClass.set('com.example.atm.ATMConsole')
+    mainClass.set('com.bank.atm.ATMConsole')
 }
 
 javadoc {

@@ -1,4 +1,4 @@
-package com.example.atm;
+package com.bank.atm;
 
 public class InsufficientFundsException extends Exception {
     public InsufficientFundsException(String message) {

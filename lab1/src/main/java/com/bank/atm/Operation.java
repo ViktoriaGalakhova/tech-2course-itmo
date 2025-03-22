@@ -1,4 +1,4 @@
-package com.example.atm;
+package com.bank.atm;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;

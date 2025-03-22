@@ -1,4 +1,4 @@
-package com.example.atm;
+package com.bank.atm;
 
 import java.math.BigDecimal;
 import java.util.Scanner;
@@ -18,7 +18,7 @@ public class ATMConsole {
 
         boolean running = true;
         while (running) {
-            System.out.println("\\nChoose an operation:");
+            System.out.println("\nChoose an operation:");
             System.out.println("1 - Check balance");
             System.out.println("2 - Deposit funds");
             System.out.println("3 - Withdraw funds");
@@ -33,14 +33,14 @@ public class ATMConsole {
                         System.out.println("Current balance: " + account.getBalance());
                         break;
                     case "2":
-                        System.out.println("Enter the amount to deposit:");
-                        BigDecimal depositAmount = new BigDecimal(scanner.nextLine());
-                        account.deposit(depositAmount);
+                        System.out.print("Enter the amount to deposit: ");
+                        BigDecimal amount = scanner.nextBigDecimal();
+                        account.deposit(amount);
                         System.out.println("Deposit successful. New balance: " + account.getBalance());
                         break;
                     case "3":
                         System.out.println("Enter the amount to withdraw:");
-                        BigDecimal withdrawAmount = new BigDecimal(scanner.nextLine());
+                        BigDecimal withdrawAmount = scanner.nextBigDecimal();
                         account.withdraw(withdrawAmount);
                         System.out.println("Withdrawal successful. New balance: " + account.getBalance());
                         break;

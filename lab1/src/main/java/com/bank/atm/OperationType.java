@@ -1,4 +1,4 @@
-package com.example.atm;
+package com.bank.atm;
 
 public enum OperationType {
     CREATE,

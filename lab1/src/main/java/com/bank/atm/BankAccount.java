@@ -1,7 +1,8 @@
-package com.example.atm;
+package com.bank.atm;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 import java.time.LocalDateTime;
 
@@ -17,7 +18,6 @@ public class BankAccount {
         this.accountId = accountId;
         this.balance = BigDecimal.ZERO;
         this.operations = new ArrayList<>();
-        // Записываем операцию создания счета
         operations.add(new Operation(LocalDateTime.now(), OperationType.CREATE, BigDecimal.ZERO, balance));
     }
 
@@ -60,7 +60,7 @@ public class BankAccount {
      * @return list of operations
      */
     public List<Operation> getOperations() {
-        return new ArrayList<>(operations);
+        return Collections.unmodifiableList(operations);
     }
 
     /**
