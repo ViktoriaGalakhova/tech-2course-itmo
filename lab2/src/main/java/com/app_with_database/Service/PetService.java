@@ -1,7 +1,8 @@
-package com.app_with_database;
+package com.app_with_database.Service;
 
+import com.app_with_database.Dao.PetDao;
 import com.app_with_database.Pet;
-import com.app_with_database.PetDao;
+
 import java.util.List;
 
 public class PetService {

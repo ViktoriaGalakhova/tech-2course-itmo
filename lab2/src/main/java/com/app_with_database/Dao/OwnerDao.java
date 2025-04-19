@@ -1,5 +1,6 @@
-package com.app_with_database;
+package com.app_with_database.Dao;
 
+import com.app_with_database.GenericDaoImpl;
 import com.app_with_database.Owner;
 import jakarta.persistence.EntityManager;
 

@@ -1,7 +1,8 @@
-package com.app_with_database;
+package com.app_with_database.Service;
 
+import com.app_with_database.Dao.OwnerDao;
 import com.app_with_database.Owner;
-import com.app_with_database.OwnerDao;
+
 import java.util.List;
 
 public class OwnerService {
