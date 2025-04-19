@@ -33,7 +33,7 @@ public class Pet {
 
     public Pet() {}
 
-    // getters/setters
+    // getters/setter
 
     public Long getId() { return id; }
     public String getName() { return name; }
