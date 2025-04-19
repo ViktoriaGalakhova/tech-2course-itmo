@@ -12,12 +12,10 @@ import org.junit.jupiter.api.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 import java.time.LocalDate;
-import java.util.List;
 import java.util.Map;
-import java.util.Optional;
 
 @TestInstance(TestInstance.Lifecycle.PER_CLASS)
-class controllertest {
+class OwnerСontrollerTest {
 
     private EntityManagerFactory emf;
     private EntityManager em;
