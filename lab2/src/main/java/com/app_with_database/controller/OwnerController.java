@@ -1,7 +1,7 @@
-package com.app_with_database.Controller;
+package com.app_with_database.controller;
 
 import com.app_with_database.Owner;
-import com.app_with_database.Service.OwnerService;
+import com.app_with_database.service.OwnerService;
 
 import java.time.LocalDate;
 import java.util.List;

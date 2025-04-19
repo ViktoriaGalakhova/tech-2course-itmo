@@ -1,6 +1,6 @@
-package com.app_with_database.Service;
+package com.app_with_database.service;
 
-import com.app_with_database.Dao.PetDao;
+import com.app_with_database.dao.PetDao;
 import com.app_with_database.Pet;
 
 import java.util.List;

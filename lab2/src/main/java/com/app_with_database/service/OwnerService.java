@@ -1,6 +1,6 @@
-package com.app_with_database.Service;
+package com.app_with_database.service;
 
-import com.app_with_database.Dao.OwnerDao;
+import com.app_with_database.dao.OwnerDao;
 import com.app_with_database.Owner;
 
 import java.util.List;

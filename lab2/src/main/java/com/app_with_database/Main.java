@@ -1,9 +1,9 @@
 package com.app_with_database;
 
-import com.app_with_database.Dao.OwnerDao;
-import com.app_with_database.Dao.PetDao;
-import com.app_with_database.Service.OwnerService;
-import com.app_with_database.Service.PetService;
+import com.app_with_database.dao.OwnerDao;
+import com.app_with_database.dao.PetDao;
+import com.app_with_database.service.OwnerService;
+import com.app_with_database.service.PetService;
 import jakarta.persistence.*;
 
 import java.time.LocalDate;

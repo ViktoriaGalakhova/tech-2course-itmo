@@ -1,4 +1,4 @@
-package com.app_with_database.Dao;
+package com.app_with_database.dao;
 
 import com.app_with_database.GenericDaoImpl;
 import com.app_with_database.Pet;

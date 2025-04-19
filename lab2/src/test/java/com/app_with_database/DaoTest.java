@@ -1,8 +1,6 @@
 package com.app_with_database;
 
-import com.app_with_database.Dao.PetDao;
-import com.app_with_database.Color;
-import com.app_with_database.Pet;
+import com.app_with_database.dao.PetDao;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;
@@ -64,7 +62,6 @@ class DaoTest {
 
     @Test
     void getAll() {
-        // prepare
         dao.deleteAll();
         Pet p1 = new Pet(); p1.setName("A"); dao.save(p1);
         Pet p2 = new Pet(); p2.setName("B"); dao.save(p2);
@@ -120,4 +117,5 @@ class DaoTest {
         // verify
         assertTrue(dao.getAll().isEmpty());
     }
+
 }
