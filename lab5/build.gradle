@@ -1,0 +1,42 @@
+plugins {
+    // Плагин Spring Boot «включаем» (но без настройки mainClassName)
+    id 'org.springframework.boot' version '3.1.2' apply false
+    // Плагин для облегчённой настройки Spring Boot зависимостей
+    id 'io.spring.dependency-management' version '1.1.0' apply false
+
+    // Плагин Java (наследуется всеми подпроектами)
+    id 'java'
+}
+
+allprojects {
+    group = 'com.example'
+    version = '1.0.0'
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+
+    repositories {
+        mavenCentral()
+    }
+}
+
+subprojects {
+    apply plugin: 'java'
+    apply plugin: 'io.spring.dependency-management'
+    // Не применяем Spring Boot напрямую, а подключаем зависимость через dependencyManagement
+    // Каждый подпроект отдельно подключит 'org.springframework.boot' плагин, если нужно.
+
+    dependencies {
+        // Общие зависимости (при необходимости). Обычно ничего не кладут, 
+        // чтобы каждый модуль явно указывал нужные зависимости.
+    }
+
+    // При желании можно задать общий тестовый фреймворк, например:
+    dependencies {
+        testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    }
+
+    // Отключим логирование в консоли при сборке подпроектов (чтобы не было лишнего шума)
+    tasks.withType(JavaCompile) {
+        options.encoding = 'UTF-8'
+    }
+}

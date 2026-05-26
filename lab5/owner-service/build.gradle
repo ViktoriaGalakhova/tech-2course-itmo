@@ -1,0 +1,45 @@
+// lab5/owner-service/build.gradle
+plugins {
+    id 'org.springframework.boot'
+    id 'io.spring.dependency-management'
+    id 'java'
+}
+
+group = 'com.example.owner'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Основной Spring Boot Starter (без web)
+    implementation 'org.springframework.boot:spring-boot-starter'
+
+    // JPA для работы с БД
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+
+    // H2 Database (runtime)
+    runtimeOnly 'com.h2database:h2'
+
+    // Spring AMQP (RabbitMQ)
+    implementation 'org.springframework.boot:spring-boot-starter-amqp'
+
+    // Jackson для серий и десерий JSON
+    implementation 'com.fasterxml.jackson.core:jackson-databind'
+
+    // Lombok (для @Data, @NoArgsConstructor и т.д.)
+    compileOnly 'org.projectlombok:lombok:1.18.26'
+    annotationProcessor 'org.projectlombok:lombok:1.18.26'
+
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}
